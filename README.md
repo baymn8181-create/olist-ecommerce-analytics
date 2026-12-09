@@ -80,7 +80,19 @@ Data challenges found and handled:
 - Cities are grouped by name without the state.
 - Purchase time is stored as a date in the Power BI model (day-level analysis only).
 - The 12-20% late-rate states and the 1,725 / $42.6K / $128K figures are sizing arithmetic, not results of an experiment.
+  
+## Power BI Dashboard
 
+- **Download Interactive Dashboard (.pbix):** [Download from Releases](https://github.com/baymn8181-create/olist-ecommerce-analytics/releases/latest)
+
+### Executive Overview
+![Executive Overview](olist1.png)
+
+### Sales & Customer Analysis
+![Sales & Customer Analysis](olist2.png)
+
+### Payment & Customer Experience
+![Payment & Customer Experience](olist3.png)
 ## 7. Repository structure
 
 ```
